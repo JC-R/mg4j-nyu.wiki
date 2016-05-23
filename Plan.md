@@ -16,7 +16,7 @@ Clusters have been built.
 To be done:
 * Implement the algorithm for selecting clusters in query time.
 
-### Tiering/Clustering
+## Tiering/Clustering
 
 To be done:
 * TODO
