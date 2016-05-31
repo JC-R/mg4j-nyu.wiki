@@ -14,6 +14,8 @@ Although a simple implementation of simulating tiering has been implemented, mor
 Clusters have been built.
 
 To be done:
+* Implement creating CSI
+* Create CSIs
 * Implement the algorithm for selecting clusters in query time.
 
 ## Tiering/Clustering
