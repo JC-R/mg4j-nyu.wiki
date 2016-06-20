@@ -16,6 +16,7 @@ The features are stored in separate files in the following format: each line con
 # Each Cluster (ordered)
 * Execution time
 * Top-N results
+* ReDDE score
 
 # Each Tier
 * Execution time
